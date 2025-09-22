@@ -7,6 +7,7 @@
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
+    "server": "node server.js",
     "api": "json-server db.json --port 8000",
     "preview": "vite preview",
     "dev:full": "concurrently \"npm run api\" \"npm run dev\""
@@ -15,6 +16,7 @@
     "axios": "^1.12.2",
     "react": "^19.1.1",
     "react-dom": "^19.1.1",
+    "react-router-dom": "^7.9.1",
     "react-toastify": "^11.0.5"
   },
   "devDependencies": {
